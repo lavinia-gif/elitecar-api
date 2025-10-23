@@ -7,7 +7,8 @@ import type { Request, Response } from "express";
  * Trata apenas de requisições relacionadas ao recurso Cliente
  */
 class ClienteController extends Cliente {
-     /**
+
+    /**
      * Faz a chamada ao modelo para obter a lista de clientes e devolve ao cliente
      * 
      * @param req Requisição do cliente
@@ -15,7 +16,7 @@ class ClienteController extends Cliente {
      * @returns (200) Lista de todos os clientes
      * @returns (500) Erro na consulta
      */
-     static async todos(req: Request, res: Response): Promise<Response> {
+    static async todos(req: Request, res: Response): Promise<Response> {
         try {
             // Chama o método listarClientes da classe Cliente para buscar todos os clientes no banco de dados
             const listaClientes: Array<Cliente> | null = await Cliente.listarClientes();
